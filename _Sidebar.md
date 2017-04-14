@@ -1,4 +1,4 @@
-**[Home](https://github.com/asuc-octo/berkeley-ios/wiki)**
+### [Home](https://github.com/asuc-octo/berkeley-ios/wiki)
 
-Guides:
+### Guides:
 - [Contributing](https://github.com/asuc-octo/berkeley-ios/wiki/Contributing)

@@ -1,4 +1,28 @@
 
-> _"I have no hecking idea what is going"_
+> _"I have no hecking idea what is going on"_
 
-\- Everyone before the creation of this wiki, probably.
+\- Everyone before the creation of this wiki probably.
+
+---
+
+### Before reading on
+
+The goal of this wiki is for team members to write design docs and tips to help understand the code base.
+
+- The alias `~/` refers to the project root `/berkeleyMobileiOS`, not the outermost directory.
+
+
+### Guides
+- Contributing
+- Swift Style Guide
+- Storyboards
+
+
+### Designs
+- Main & Hover Search (coming soon &#8482;)
+- Resource
+    - Types & Context (coming soon &#8482;)
+    - Container & Detail Views
+- DataSource & backend fetching
+- Favorites & FavoriteStore
+- Transit

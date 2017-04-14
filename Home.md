@@ -3,7 +3,6 @@
 
 \- Everyone before the creation of this wiki probably.
 
----
 
 ### Before reading on
 
@@ -11,6 +10,8 @@ The goal of this wiki is for team members to write design docs and tips to help 
 
 - The alias `~/` refers to the project root `/berkeleyMobileiOS`, not the outermost directory.
 
+
+## Contents
 
 ### Guides
 - Contributing

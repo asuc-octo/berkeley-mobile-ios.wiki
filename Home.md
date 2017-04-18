@@ -8,7 +8,7 @@
 
 The goal of this wiki is for team members to write design docs and tips to help understand the code base.
 
-- The alias `~/` refers to the project root `/berkeleyMobileiOS`, not the outermost directory.
+- The alias `~/` refers to the source code `berkeleyMobileiOS/`, not the outermost directory with files like `xcodeproj` and `xcworkspace`.
 
 
 ## Contents

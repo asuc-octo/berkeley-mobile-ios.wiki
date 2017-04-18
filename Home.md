@@ -13,11 +13,10 @@ The goal of this wiki is for team members to write design docs and tips to help 
 
 ## Contents
 
-### Guides
-- Contributing
-- Swift Style Guide
-- Storyboards
-
+### Contributing:
+- [Setup](https://github.com/asuc-octo/berkeley-ios/wiki/Setup)
+- [Style Guide](https://github.com/asuc-octo/berkeley-ios/wiki/Style-Guide)
+- [Pull Requests & Reviews](https://github.com/asuc-octo/berkeley-ios/wiki/Pull-Requests-&-Reviews)
 
 ### Designs
 - Main & Hover Search (coming soon &#8482;)

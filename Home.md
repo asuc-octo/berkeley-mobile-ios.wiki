@@ -20,8 +20,8 @@ The goal of this wiki is for team members to write design docs and tips to help 
 
 ### Designs
 - Main & Hover Search (coming soon &#8482;)
-- Resource
-    - Types & Context (coming soon &#8482;)
+- Resources
+    - Types and Groups
     - Container & Detail Views
 - DataSource & backend fetching
 - Favorites & FavoriteStore

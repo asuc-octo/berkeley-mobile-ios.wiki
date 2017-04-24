@@ -10,4 +10,6 @@ $ git remote add upstream https://github.com/asuc-octo/berkeley-ios.git
 3. CocoaPods
     - if you don't have pods, refer to their website for installation <https://cocoapods.org/>
     - run `$ pod install` to download the libraries project uses
-    - **Note**: the `Pods/` directory will be ignored in the future, and you'll have to run `pod install` whenever he `podfile` gets updated
+    - **Note**: the `Pods/` directory will be ignored in the future, and you'll have to run `pod install` whenever the `podfile` gets updated
+
+4. Open the .xcworkspace file. It should open in Xcode and compile.
